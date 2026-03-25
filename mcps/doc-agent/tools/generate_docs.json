@@ -1,0 +1,11 @@
+{
+  "name": "generate_docs",
+  "description": "Generate documentation for all scanned modules (developer + client). Run sync and scan first.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "connection_id": { "type": "string", "description": "Connection ID" }
+    },
+    "required": ["connection_id"]
+  }
+}

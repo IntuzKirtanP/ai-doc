@@ -1,0 +1,5 @@
+.pending-page nav { margin-bottom: 1rem; }
+.pending-page .updates { display: flex; flex-direction: column; gap: 1rem; }
+.pending-page .update-card { border: 1px solid #ccc; padding: 1rem; border-radius: 8px; }
+.pending-page .diff-preview { max-height: 200px; overflow: auto; font-size: 12px; }
+.pending-page .actions button { margin-right: 0.5rem; }

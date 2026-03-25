@@ -1,0 +1,10 @@
+.docs-page nav { margin-bottom: 1rem; }
+.docs-page .layout { display: flex; gap: 1rem; }
+.docs-page aside { min-width: 220px; }
+.docs-page aside ul { list-style: none; padding: 0; }
+.docs-page aside li { display: flex; align-items: center; gap: 0.25rem; margin: 0.25rem 0; }
+.docs-page main { flex: 1; }
+.docs-page .doc-content { white-space: pre-wrap; font-family: inherit; }
+.docs-page .variant-tabs { margin-bottom: 0.5rem; }
+.docs-page .variant-tabs button.active { font-weight: 600; }
+.docs-page .empty { color: #666; font-size: 0.95rem; }

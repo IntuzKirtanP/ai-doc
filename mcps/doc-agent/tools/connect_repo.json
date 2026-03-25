@@ -1,0 +1,14 @@
+{
+  "name": "connect_repo",
+  "description": "Register a repository connection. provider: github|gitlab|bitbucket|azure_devops. token_ref: optional env var name for PAT.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "provider": { "type": "string", "description": "Git provider", "enum": ["github", "gitlab", "bitbucket", "azure_devops"] },
+      "repo_url": { "type": "string", "description": "Clone URL of the repo" },
+      "branch": { "type": "string", "description": "Branch to track", "default": "main" },
+      "token_ref": { "type": "string", "description": "Optional env var name for token" }
+    },
+    "required": ["provider", "repo_url"]
+  }
+}

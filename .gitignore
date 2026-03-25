@@ -1,0 +1,52 @@
+# --- Secrets & local env (never commit) ---
+.env
+.env.*
+!.env.example
+web_ui/.env
+web_ui/.env.*
+!web_ui/.env.example
+
+# --- Python ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# --- Node (web_ui) ---
+web_ui/node_modules/
+web_ui/dist/
+web_ui/.vite/
+
+# --- Runtime / generated (local only) ---
+workspaces/
+docs/
+data/
+.run/
+
+# --- Logs & local DBs ---
+*.log
+*.sqlite
+*.db
+
+# --- IDE & OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

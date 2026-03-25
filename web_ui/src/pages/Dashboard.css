@@ -1,0 +1,11 @@
+.dashboard nav { margin-bottom: 1rem; }
+.dashboard nav a { margin-right: 1rem; }
+.dashboard .error { color: #c00; margin: 0.5rem 0; padding: 0.5rem; background: #fee; border-radius: 4px; }
+.dashboard .success { color: #0a0; margin: 0.5rem 0; padding: 0.5rem; background: #efe; border-radius: 4px; }
+.dashboard .connections { display: flex; flex-direction: column; gap: 1rem; }
+.dashboard .card { border: 1px solid #ccc; padding: 1rem; border-radius: 8px; }
+.dashboard .repo { font-weight: 600; }
+.dashboard .actions { margin-top: 0.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.dashboard .actions button, .dashboard .actions a { margin-right: 0; }
+.dashboard .actions a.btn-docs { font-weight: 600; color: #06c; text-decoration: underline; }
+.dashboard .actions a.btn-pending { color: #666; }

@@ -1,0 +1,13 @@
+{
+  "name": "get_doc",
+  "description": "Get doc content for a module. variant: developer|client.",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "connection_id": { "type": "string" },
+      "module_id": { "type": "string" },
+      "variant": { "type": "string", "enum": ["developer", "client"], "default": "developer" }
+    },
+    "required": ["connection_id", "module_id"]
+  }
+}

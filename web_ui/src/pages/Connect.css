@@ -1,0 +1,5 @@
+.connect nav { margin-bottom: 1rem; }
+.connect .error { color: #c00; margin: 0.5rem 0; }
+.connect form { display: flex; flex-direction: column; max-width: 400px; gap: 0.75rem; }
+.connect label { display: flex; flex-direction: column; }
+.connect input, .connect select { padding: 0.4rem; }

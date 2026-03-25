@@ -1,0 +1,30 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Git
+GitPython>=3.1.40
+
+# HTTP and async
+httpx>=0.26.0
+aiofiles>=23.2.1
+
+# Config and validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# LLM providers (optional: install only what you use)
+openai>=1.12.0
+anthropic>=0.18.0
+google-generativeai>=0.8.0
+
+# MCP
+mcp>=1.0.0
+
+# Tree-sitter for parsing (optional, for Sub-Plan 2)
+tree-sitter>=0.21.0
+
+# Background tasks (optional)
+# redis>=5.0.0
+# celery>=5.3.0
