@@ -52,6 +52,36 @@ chmod +x start-doc-agent.sh stop-doc-agent.sh
 Override backend port: `DOC_AGENT_API_PORT=8000 ./start-doc-agent.sh`  
 Logs: `.run/backend.log` and `.run/web.log`.
 
+## Publishing to GitHub
+
+The repo is configured with `origin` → `https://github.com/IntuzKirtanP/ai-doc.git` and default branch `main`.  
+**Push from your machine** (this environment cannot authenticate to GitHub):
+
+```bash
+cd doc-agent
+# Optional: set your name/email for commits (repo-local)
+git config user.name "Your Name"
+git config user.email "you@example.com"
+
+git push -u origin main
+```
+
+**HTTPS:** GitHub will prompt for credentials. Use a [Personal Access Token](https://github.com/settings/tokens) as the password (not your account password).  
+**SSH (recommended):** add a deploy key or your SSH key to GitHub, then:
+
+```bash
+git remote set-url origin git@github.com:IntuzKirtanP/ai-doc.git
+git push -u origin main
+```
+
+If the remote already has commits (e.g. a README created on GitHub), integrate without force-push:
+
+```bash
+git fetch origin
+git pull origin main --rebase   # or: git pull origin main --allow-unrelated-histories
+git push -u origin main
+```
+
 ## Repository layout
 
 - `backend/` — FastAPI app, connections, scanner, generator, diff, validation, store, webhooks
